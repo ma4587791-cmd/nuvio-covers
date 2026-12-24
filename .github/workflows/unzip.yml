@@ -1,0 +1,20 @@
+name: unzip
+on:
+  push:
+    paths: ['.github/workflows/unzip.yml']
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for i in 1 2 3; do unzip -q -o jaw-$i.zip; done
+          test "$(find ala-jawwak -type f | wc -l)" = "67"
+          git rm -q jaw-1.zip jaw-2.zip jaw-3.zip
+          git add ala-jawwak
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Unpack lists"
+          git push
