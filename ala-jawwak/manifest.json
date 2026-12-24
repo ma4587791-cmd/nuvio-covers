@@ -1,6 +1,6 @@
 {
     "id":  "community.ala-jawwak.lists",
-    "version":  "1.0.0",
+    "version":  "1.1.0",
     "name":  "على جوّك",
     "description":  "Curated film, series and anime lists",
     "resources":  [
@@ -14,6 +14,52 @@
                        "tt"
                    ],
     "catalogs":  [
+                     {
+                         "type":  "series",
+                         "id":  "jaw-night",
+                         "name":  "وش أشوف الليلة",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "movie",
+                         "id":  "jaw-night",
+                         "name":  "وش أشوف الليلة",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
                      {
                          "type":  "series",
                          "id":  "jaw-top",
