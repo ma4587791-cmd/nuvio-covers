@@ -1,0 +1,524 @@
+{
+    "id":  "community.ala-jawwak.lists",
+    "version":  "1.0.0",
+    "name":  "على جوّك",
+    "description":  "Curated film, series and anime lists",
+    "resources":  [
+                      "catalog"
+                  ],
+    "types":  [
+                  "series",
+                  "movie"
+              ],
+    "idPrefixes":  [
+                       "tt"
+                   ],
+    "catalogs":  [
+                     {
+                         "type":  "series",
+                         "id":  "jaw-top",
+                         "name":  "الأقرب لذوقك",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "movie",
+                         "id":  "jaw-top",
+                         "name":  "الأقرب لذوقك",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "series",
+                         "id":  "jaw-det",
+                         "name":  "محققين أذكياء",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "movie",
+                         "id":  "jaw-det",
+                         "name":  "محققين أذكياء",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "series",
+                         "id":  "jaw-spy",
+                         "name":  "جواسيس وهويات سرية",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "movie",
+                         "id":  "jaw-spy",
+                         "name":  "جواسيس وهويات سرية",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "series",
+                         "id":  "jaw-lone",
+                         "name":  "بطل خطير من البداية",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "movie",
+                         "id":  "jaw-lone",
+                         "name":  "بطل خطير من البداية",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "series",
+                         "id":  "jaw-con",
+                         "name":  "عقول مدبرة ونصابين",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "movie",
+                         "id":  "jaw-con",
+                         "name":  "عقول مدبرة ونصابين",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "series",
+                         "id":  "jaw-love",
+                         "name":  "رومانسية وتشويق",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "movie",
+                         "id":  "jaw-love",
+                         "name":  "رومانسية وتشويق",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "series",
+                         "id":  "jaw-super",
+                         "name":  "خوارق وحب ممنوع",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "movie",
+                         "id":  "jaw-super",
+                         "name":  "خوارق وحب ممنوع",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "series",
+                         "id":  "jaw-epic",
+                         "name":  "فانتازيا وتاريخ",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "movie",
+                         "id":  "jaw-epic",
+                         "name":  "فانتازيا وتاريخ",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "series",
+                         "id":  "jaw-sci",
+                         "name":  "زمن وخيال علمي",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "movie",
+                         "id":  "jaw-sci",
+                         "name":  "زمن وخيال علمي",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "series",
+                         "id":  "jaw-hero",
+                         "name":  "أبطال بقوى خارقة",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "movie",
+                         "id":  "jaw-hero",
+                         "name":  "أبطال بقوى خارقة",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "series",
+                         "id":  "jaw-anime",
+                         "name":  "أنمي",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     },
+                     {
+                         "type":  "movie",
+                         "id":  "jaw-anime",
+                         "name":  "أنمي",
+                         "genres":  [
+                                        "All"
+                                    ],
+                         "extra":  [
+                                       {
+                                           "name":  "genre",
+                                           "isRequired":  true,
+                                           "options":  [
+                                                           "All"
+                                                       ]
+                                       }
+                                   ],
+                         "extraRequired":  [
+                                               "genre"
+                                           ],
+                         "extraSupported":  [
+                                                "genre"
+                                            ]
+                     }
+                 ]
+}
